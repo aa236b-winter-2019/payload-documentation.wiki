@@ -7,3 +7,12 @@
 5. The payload shall include a GPS receiver for precision timing and orbit determination.
 6. The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low.
 7. A port to allow programming of the single-board computer shall be accessible from the outside of the spacecraft.
+
+# Payload Subsystem Verification
+1. 
+2.
+3. 
+4.
+5.
+6.
+7.
