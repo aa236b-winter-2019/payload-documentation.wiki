@@ -13,7 +13,18 @@
 
 **Estimated Maximum Power Consumption: 138 mW**
 
-
 # SDR
 
-# Computer
+[LimeSDR](https://wiki.myriadrf.org/LimeMicro:LMS7002M_Datasheet)
+
+### Specifications
+
+* Supply Voltage (High): 1.89 Volts
+* TX Supply Current: 350 mA
+* RX Supply Current: 420 mA
+* Operating Temperature: -40 to 85 degrees Celsius
+
+**Estimated Maximum Power Consumption: 794 mW**
+
+# Single-Board Computer
+
