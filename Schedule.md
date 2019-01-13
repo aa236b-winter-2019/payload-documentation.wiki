@@ -1,6 +1,6 @@
 ## Timeline
 Week | Date | Items | Risks/Blocking
----|---|---|---
+:---:|:---:|:---:|:---:
 2 | Jan 14 | Identify requirements, verification, interfaces, schedule, risks, tasks, resources
 3 | Jan 21 | Finalize design | **Subsystem interfaces**
 4 | Jan 28 | Purchase hardware | **Procurement lead-time**
