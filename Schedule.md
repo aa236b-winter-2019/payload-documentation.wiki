@@ -6,6 +6,6 @@ Week | Date | Items | Risks/Blocking
 4 | Jan 28 | Purchase hardware | **Procurement lead-time**
 5 | Feb 4 | Fabrication | **Resources (Equipment/Facilities)**
 6 | Feb 11 | Fabrication
-7 | Feb 18 | Fabrication / Testing
-8 | Feb 25 | Testing
+7 | Feb 18 | Fabrication
+8 | Feb 25 | Testing | **Verification procedures**
 9 | March 4 | Subsystem completion
