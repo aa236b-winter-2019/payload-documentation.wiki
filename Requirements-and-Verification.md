@@ -1,4 +1,4 @@
-# Payload Subsystem Requirements
+# Requirements
 
 1. The payload shall conform to the mechanical specifications of the PC/104 Specification v2.6.
 2. Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13.
@@ -8,7 +8,7 @@
 6. The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low.
 7. A port to allow programming of the single-board computer shall be accessible from the outside of the spacecraft.
 
-# Payload Subsystem Verification
+# Verification
 1. 
 2.
 3. 
