@@ -1,6 +1,6 @@
 # GPS Receiver
 
-[Data Sheet](../References/GPS_Data_Sheet.pdf)
+[Data Sheet](payload-documentation/References/GPS_Data_Sheet.pdf)
 
 # SDR
 
