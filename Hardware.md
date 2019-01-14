@@ -30,18 +30,18 @@
 
 # Single-Board Computer
 
-Raspberry Pi 3 Model B(https://www.terraelectronica.ru/pdf/show?pdf_file=%252Fds%252Fpdf%252FT%252FTechicRP3.pdf)
+[Raspberry Pi 3 Model B](https://www.terraelectronica.ru/pdf/show?pdf_file=%252Fds%252Fpdf%252FT%252FTechicRP3.pdf)
 
 ### Specifications
 
-*Processor: Quad Cortex-A53, 1.2GHz
-*Random Access Memory: 1 GB SDRAM
-*Storage: 4GB flash, micro-SD
-*Voltage: 5V
-*Current: 700 mA
-*Dimensions: 85.6 x 56 x 21mm
-*Power connector: micro-USB
-*Operating System : Linux or Windows 10 IoT
-*Connectors (Interfacing): Ethernet, Video Output (HDMI), Audio Output (4x USB 2.0, HDMI), GPIO, micro-SD slot
+* Processor: Quad Cortex-A53, 1.2GHz
+* Random Access Memory: 1 GB SDRAM
+* Storage: 4GB flash, micro-SD
+* Voltage: 5V
+* Current: 700 mA
+* Dimensions: 85.6 x 56 x 21mm
+* Power connector: micro-USB
+* Operating System : Linux or Windows 10 IoT
+* Connectors (Interfacing): Ethernet, Video Output (HDMI), Audio Output (4x USB 2.0, HDMI), GPIO, micro-SD slot
 
 
