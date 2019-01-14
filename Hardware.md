@@ -44,4 +44,4 @@
 * Operating System : Linux or Windows 10 IoT
 * Connectors (Interfacing): Ethernet, Video Output (HDMI), Audio Output (4x USB 2.0, HDMI), GPIO, micro-SD slot
 
-**Estimated Maximum Power Consumption: 3.5 W**
+**Estimated Maximum Power Consumption: 3.5 W (max value)**
