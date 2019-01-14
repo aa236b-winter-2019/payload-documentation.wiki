@@ -34,8 +34,7 @@
 
 * Frequency Range : 55MHz - 2300MHz
 * Supply Voltage (High): 1.65 Volts
-* TX Supply Current: 
-* RX Supply Current: 
+* Supply Current: 79 mA
 * Operating Temperature: -40 to 85 degrees Celsius
 * 0.5PPM, ultra-low phase noise TCXO 
 * Dimensions: 
