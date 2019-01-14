@@ -10,8 +10,8 @@
 
 ## Software
 * Integration into the state machine
- * Watchdog 
- * Payload modes: quiescent and active
+  * Watchdog 
+  * Payload modes: quiescent and active
 * Data transfer
- * GPS Data
- * Animal tag data
+  * GPS Data
+  * Animal tag data
