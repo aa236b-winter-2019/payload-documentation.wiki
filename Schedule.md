@@ -3,7 +3,7 @@ Week | Date | Items | Risks/Blocking
 :---:|:---:|---|:---:
 2 | Jan 14 | Identify requirements, verification, interfaces, schedule, risks, tasks, resources
 3 | Jan 21 | Finalize design | **Subsystem interfaces**
-4 | Jan 28 | Purchase hardware | **Procurement lead-time**
+4 | Jan 28 | Purchase hardware | **Procurement lead-time/Defective components**
 5 | Feb 4 | Fabrication | **Resources (Equipment/Facilities)**
 6 | Feb 11 | Fabrication
 7 | Feb 18 | Fabrication
