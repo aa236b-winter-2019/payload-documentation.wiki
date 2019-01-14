@@ -28,6 +28,19 @@
 
 **Estimated Maximum Power Consumption: 794 mW**
 
+[NESDR SMArt XTR SDR] (https://www.nooelec.com/store/sdr/nesdr-smart-xtr-sdr.html)
+
+### Specifications
+
+* Frequency Range : 55MHz - 2300MHz
+* Supply Voltage (High): 1.65 Volts
+* TX Supply Current: 
+* RX Supply Current: 
+* Operating Temperature: -40 to 85 degrees Celsius
+* 0.5PPM, ultra-low phase noise TCXO 
+* Dimensions: 
+
+
 # Single-Board Computer
 
 [Raspberry Pi 3 Model B](https://www.terraelectronica.ru/pdf/show?pdf_file=%252Fds%252Fpdf%252FT%252FTechicRP3.pdf)
