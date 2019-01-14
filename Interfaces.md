@@ -3,10 +3,12 @@
 ## Electrical 
 * Power supply
 * GPS antenna connection
+* Connection to main computer for data transfer
 
 ## Mechanical
 * Payload PCB integration
   * Must fit within the CubeSat stack
+* Accessible port to payload while installed on the CubeSat
 
 ## Software
 * Integration into the state machine
