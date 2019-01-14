@@ -28,7 +28,7 @@
 
 **Estimated Maximum Power Consumption: 794 mW**
 
-[NESDR SMArt XTR SDR] (https://www.nooelec.com/store/sdr/nesdr-smart-xtr-sdr.html)
+[NESDR SMArt XTR SDR](https://www.nooelec.com/store/sdr/nesdr-smart-xtr-sdr.html)
 
 ### Specifications
 
