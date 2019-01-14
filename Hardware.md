@@ -69,8 +69,8 @@
 * Voltage: 3.3V
 * Current: 700 mA
 * Dimensions: 67.6 x 30 x 3.7 mm
-* Power connector: micro-USB
+* Power connector: None
 * Operating System : Linux or Windows 10 IoT
-* Connectors (Interfacing): Ethernet, Video Output (HDMI), Audio Output (4x USB 2.0, HDMI), GPIO, micro-SD slot
+* Connectors (Interfacing): None
 
 **Estimated Maximum Power Consumption: 3.5 W (max value)**
