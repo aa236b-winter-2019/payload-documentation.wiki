@@ -39,6 +39,7 @@
 * 0.5PPM, ultra-low phase noise TCXO 
 * Dimensions: 
 
+**Continuous Operation Power Consumption: 108 mW**
 
 # Single-Board Computer
 
