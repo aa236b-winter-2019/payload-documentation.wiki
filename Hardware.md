@@ -58,3 +58,19 @@
 * Connectors (Interfacing): Ethernet, Video Output (HDMI), Audio Output (4x USB 2.0, HDMI), GPIO, micro-SD slot
 
 **Estimated Maximum Power Consumption: 3.5 W (max value)**
+
+[Raspberry Pi Compute Module 3](https://www.alliedelec.com/raspberry-pi-cm3/70967593/?src=raspberrypi)
+
+### Specifications
+
+* Processor: Quad Cortex-A53, 1.2GHz
+* Random Access Memory: 1 GB LPDDR
+* Storage: 4GB flash
+* Voltage: 3.3V
+* Current: 700 mA
+* Dimensions: 85.6 x 56 x 21mm
+* Power connector: micro-USB
+* Operating System : Linux or Windows 10 IoT
+* Connectors (Interfacing): Ethernet, Video Output (HDMI), Audio Output (4x USB 2.0, HDMI), GPIO, micro-SD slot
+
+**Estimated Maximum Power Consumption: 3.5 W (max value)**
