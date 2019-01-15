@@ -1,5 +1,11 @@
 ### Equipment
 
+* 5V power cables for Raspberry Pis
+* Breadboard for testing
+* Jumper cables
+* Multi-meter for verifying power/amperage constraints
+
+
 ### Facilities
 
 * Lab 64 for PCB design
