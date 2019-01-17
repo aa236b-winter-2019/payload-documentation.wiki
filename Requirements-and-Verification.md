@@ -1,7 +1,7 @@
 No. | Requirements | Verification
 :---: | --- | ---
 1 | The payload shall conform to the mechanical specifications of  <br /> the PC/104 Specification v2.6 | Line by line review of guidelines <br /> Design Check Rule (DCR) in accordance with PC104 Standard on PCB design software
-2 | Materials used shall be compliant with the outgassing specifications in  <br /> the CubeSat Design Specification rev. 13 | Accounted for in hardware selection
+2 | Materials used shall be compliant with the outgassing specifications in  <br /> the CubeSat Design Specification rev. 13 | Line by line review of specifications <br /> Accounted for in hardware selection
 3 | The payload shall include a single-board computer capable  <br /> of running GNURadio | Accounted for in hardware selection and bench testing with different models of single board computers and different configurations modelized on GNURadio software
 4 | The payload shall include a software-defined radio with  <br /> a frequency stability of a 0.5 ppm or better capable of receiving signals  <br /> from 400-440 MHz | Accounted for in hardware selection <br /> Testing with real signals using a radio emitter simulating Tags in the appropriate frequency range
 5 | The payload shall include a GPS receiver for  <br /> precision timing and orbit determination | Accounted for in hardware selection (SkyTraq S1216) <br /> Testing the receiver and its antenna by positioning the system outdoor at a known location on campus for comparison of results and accuracy determination
