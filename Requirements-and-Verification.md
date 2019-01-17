@@ -1,6 +1,6 @@
 No. | Requirements | Verification
 :---: | --- | ---
-1 | The payload shall conform to the mechanical specifications of  <br /> the PC/104 Specification v2.6 | Line by line review of guidelines
+1 | The payload shall conform to the mechanical specifications of  <br /> the PC/104 Specification v2.6 | Line by line review of guidelines/Design Check Rule (DCR) on PCB design software
 2 | Materials used shall be compliant with the outgassing specifications in  <br /> the CubeSat Design Specification rev. 13 | Accounted for in hardware selection
 3 | The payload shall include a single-board computer capable  <br /> of running GNURadio | Accounted for in hardware selection and bench testing
 4 | The payload shall include a software-defined radio with  <br /> a frequency stability of a 0.5 ppm or better capable of receiving signals  <br /> from 400-440 MHz | Accounted for in hardware selection <br /> Testing with real signals
