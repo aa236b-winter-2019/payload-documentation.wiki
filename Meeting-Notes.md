@@ -8,3 +8,10 @@
 * Block diagram
 * Shopping cart 
 * Update our own tasks in the integration project folder. The SDR, Computer, GPS project folders can be used for more specific task relating to those components (or we can just use one if that makes more sense)
+
+### 1/18/19
+
+* Hook up raspberry pi to GNURadio and receive something (FM radio)
+* GUI: GQRX
+* Active patch antenna, fit on solar panel, surface mounted with connector (ideally), find a few options (talk to electrical team)
+* Benchmarking: measure current consumption, real power budget, everything at 5 V
