@@ -24,3 +24,4 @@
 * GPS splitter on board (from KickSat)
 * Start PCB layout (PC104/mechanical, GPS/RF Splitter, connector to motherboard, Pi, routing for power)
 * 6 pins (Enable pin)
+* Make list of hardware to purchase
