@@ -1,1 +1,0 @@
-![](file:///C:/Users/atbin/Downloads/IMG_20190117_230328%20(1).jpg)
