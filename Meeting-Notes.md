@@ -41,4 +41,5 @@
 * Plot frequency received for ~5 mins
 * Set up on a bench in REx Lab
 * CAD files from Eagle for SolidWorks - else bounding box, access ports, etc
+* What should our access port be? USB, SD card, ..
 
