@@ -25,3 +25,19 @@
 * Start PCB layout (PC104/mechanical, GPS/RF Splitter, connector to motherboard, Pi, routing for power)
 * 6 pins (Enable pin)
 * Make list of hardware to purchase
+
+### 1/28/19
+* Pi 3: enough CPU for gqrx. If power draw isn't too large on 3, can use the 3. Turn off other settings (wifi) to help reduce power draw.
+* Get power consumption on Pi 3
+* GPS power: 3.3 volt trace from electrical, Pi 3 also has a 3.3V pin
+* GPS patch antenna materials (mounting: epoxy?) Screw mounting options?
+* Order GPS antenna - digikey, etc.
+* Power GPS antenna via 1.8V,3.0V/5.5V - can be supplied by RF splitter
+* GPS antenna plugs into our board then to the GPS
+* Two antennas with RF splitter into GPS
+* SkyTrack model of Zac's GPS - Standard COTS model for testing, swap out one for final board
+* PCB design for review 1/31, order on 2/4!
+* Reference oscillator for testing (GPS lab)
+* Plot frequency received for ~5 mins
+
+
