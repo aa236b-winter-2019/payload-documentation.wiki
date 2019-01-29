@@ -39,5 +39,5 @@
 * PCB design for review 1/31, order on 2/4!
 * Reference oscillator for testing (GPS lab)
 * Plot frequency received for ~5 mins
-
+* Set up on a bench in REx Lab
 
