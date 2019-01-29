@@ -13,6 +13,10 @@
 
 **Estimated Maximum Power Consumption: 163 mW**
 
+# GPS Patch Antenna (2)
+
+[Patch](https://www.taoglas.com/product/ap-12b-gps-2-stage-active-patch-12mm-2/)
+
 # RF Splitter
 
 ### Link between 2 GPS patch antennas and single GPS receiver
