@@ -42,4 +42,10 @@
 * Set up on a bench in REx Lab
 * CAD files from Eagle for SolidWorks - else bounding box, access ports, etc
 * What should our access port be? USB, SD card, ..
+* ELECTRICAL: 6-pin connection 
+  * 5 V
+  * 3.3 V
+  * GND
+  * UART (TX and RX)
+  * GPIO (enable pin, etc.)
 
