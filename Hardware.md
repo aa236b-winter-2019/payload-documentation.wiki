@@ -13,6 +13,10 @@
 
 **Estimated Maximum Power Consumption: 163 mW**
 
+# RF Splitter
+
+### Link between 2 GPS patch antennas and single GPS receiver
+
 # SDR
 
 [LimeSDR](https://wiki.myriadrf.org/LimeMicro:LMS7002M_Datasheet)
