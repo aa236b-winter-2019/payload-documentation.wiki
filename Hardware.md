@@ -20,8 +20,9 @@
 ### Specifications
 
 * Active GPS/Galileo Patch Antenna
-* Dimensions: 13*13*6mm
-* Input Voltage: 1.8V/3.0V/5.5V 
+* Dimensions: 13 x 13 x 6 mm
+* Input Voltage: 1.8V/3.0V/5.5V
+* Connector: U.FL
 
 # RF Splitter
 
