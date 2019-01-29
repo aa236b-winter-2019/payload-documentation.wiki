@@ -32,7 +32,7 @@
 * GPS power: 3.3 volt trace from electrical, Pi 3 also has a 3.3V pin
 * GPS patch antenna materials (mounting: epoxy?) Screw mounting options?
 * Order GPS antenna - digikey, etc.
-* Power GPS antenna via 1.8V,3.0V/5.5V - can be supplied by RF splitter
+* Power GPS antenna via 1.8V/3.0V/5.5V - can be supplied by RF splitter
 * GPS antenna plugs into our board then to the GPS
 * Two antennas with RF splitter into GPS
 * SkyTrack model of Zac's GPS - Standard COTS model for testing, swap out one for final board
@@ -48,4 +48,5 @@
   * GND
   * UART (TX and RX)
   * GPIO (enable pin, etc.)
-
+* SOFTWARE: Scheduling for turning on/off payload - will be a time to turn on
+* Payload will be on for roughly 10 min at a time
