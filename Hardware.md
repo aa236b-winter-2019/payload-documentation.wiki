@@ -17,6 +17,12 @@
 
 [Patch](https://www.taoglas.com/product/ap-12b-gps-2-stage-active-patch-12mm-2/)
 
+### Specifications
+
+* Active GPS/Galileo Patch Antenna
+* Dimensions: 13*13*6mm
+* Input Voltage: 1.8V/3.0V/5.5V 
+
 # RF Splitter
 
 ### Link between 2 GPS patch antennas and single GPS receiver
