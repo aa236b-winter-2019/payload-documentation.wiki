@@ -28,6 +28,11 @@
 
 ### Link between 2 GPS patch antennas and single GPS receiver
 
+[PD1120](https://www.instockwireless.com/power_divider_pd1120_fab.htm)
+
+* 50.3 x 50.3 x 19.1 mm
+* SMA Female connections 
+
 # SDR
 
 [LimeSDR](https://wiki.myriadrf.org/LimeMicro:LMS7002M_Datasheet)
