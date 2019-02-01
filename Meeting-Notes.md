@@ -50,3 +50,11 @@
   * GPIO (enable pin, etc.)
 * SOFTWARE: Scheduling for turning on/off payload - will be a time to turn on
 * Payload will be on for roughly 10 min at a time
+
+### 1/31/19
+* Flip GPIO on Pi and put USB connectors on PCB
+* Calipers to measure spacing between pins
+* Stand-offs
+* FTDI
+* Powering down: warning signal from motherboard
+* RF splitter on chip
