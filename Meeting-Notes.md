@@ -58,3 +58,16 @@
 * FTDI
 * Powering down: warning signal from motherboard
 * RF splitter on chip
+
+### 2/4/19
+* Order patch antenna, GPS receivers for testing
+* Assemble cart for tonight (GPS, Pis, standoffs)
+* Plug SDR into a socket on the board, don't break apart the radio
+  * USB to serial (FTDI) on board for this
+* External communication port: USB vs SD card access vs UART
+  * Likely a USB
+  * This may route down to the electrical board for physical access, six pin (2x3) connection to the electrical board
+* Board review Thursday (2/7/19), order Friday
+* Make bounding box models for our board (SDR, Pi, GPS, Converters)
+
+
