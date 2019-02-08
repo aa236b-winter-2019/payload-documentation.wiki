@@ -70,4 +70,13 @@
 * Board review Thursday (2/7/19), order Friday
 * Make bounding box models for our board (SDR, Pi, GPS, Converters)
 
+### 2/7/19
+* Match motherboard pin connectors
+* Remove VCC3.3 from motherboard
+* Run 1PPS into GPIO on Pi (for timing)
+* Place UFL connectors right next to chip (small traces, impedance matching)
+* Place all GPS stuff together, ground plane for the whole back
+* Make sure GPS cables are long enough
+* Design rule checker - OSH park eagle file
+* Everything can be moved to the topside and back can be ground plane
 
