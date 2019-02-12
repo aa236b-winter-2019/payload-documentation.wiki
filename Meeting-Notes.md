@@ -80,3 +80,7 @@
 * Design rule checker - OSH park eagle file
 * Everything can be moved to the topside and back can be ground plane
 
+### 2/11/19
+* Software meeting with Zac (choose time)
+* Finalize board and connections with electrical
+* Bounding box CAD
