@@ -84,3 +84,9 @@
 * Software meeting with Zac (choose time)
 * Finalize board and connections with electrical
 * Bounding box CAD
+
+### 2/21/19
+* Don't use FM radio for testing (we will have a much more narrow peak) (or GNURadio over USB)
+* Use SDR for Tx, get end-to-end process working
+* Piece together hardware, put together order for passive circuitry, FTDI chip
+* Frequency Translating block in GNURadio for avoiding DC spike 
