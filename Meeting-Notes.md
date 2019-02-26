@@ -90,3 +90,9 @@
 * Use SDR for Tx, get end-to-end process working
 * Piece together hardware, put together order for passive circuitry, FTDI chip
 * Frequency Translating block in GNURadio for avoiding DC spike 
+
+### 2/25/19
+* Wednesday - get pi on board
+* Export matlab realistic frequencies into gnu radio
+* Tweak FFT parameters for estimator
+* Make sure board model fits with mechanical
