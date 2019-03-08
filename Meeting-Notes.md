@@ -96,3 +96,9 @@
 * Export matlab realistic frequencies into gnu radio
 * Tweak FFT parameters for estimator
 * Make sure board model fits with mechanical
+
+### 3/7/19
+* ReadComplexBinary
+* Correct sample rate when pulling into grc from Matlab 
+* Don't need throttle with actual sdr
+* Finish board at the end of next week
