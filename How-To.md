@@ -54,7 +54,7 @@ The interfacing of the payload board with the motherboard is made using 6 pins c
 
 ![](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/connector.jpg)
 
-Finally, a requirement of the sub-system is to feature a port allowing testing and programming. For simplicity, and after discussion with the Electrical team, it is decided to add a 6 pin connector on the payload board. This connector will be linked to a USB connection on the motherboard allowing for the required access. This allows us to have access to all subsystems of the PandaSat at only one point. 
+Finally, a requirement of the sub-system is to feature a port allowing testing and programming. For simplicity, and after discussion with the Electrical team, it is decided to add a 6 pin connector on the payload board. This connector will be linked to a USB connection on the motherboard allowing for the required access. This allows us to have access to all subsystems of the PandaSat at only one point.
 
 # Eagle Design
 
@@ -70,7 +70,19 @@ The following picture shows the final version of the board:
 
 This final version is complete but features some elements that are not present on the board used. Indeed, on the previous version, a few connections were missing on the USB socket and have been arranged. 
 
+Eagle Files were used to create a simple CAD model of the payload sub-system to be transmitted to te mechanicl team:
+
+![](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/CAD.jpg)
+
+The following picture shows the vertical profile of the board, on which we had some mechanical constraints for the integration phase in the satellite:
+
+![](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/vertical%20profile.jpg)
+
 # Fabrication
+
+The board is ordered on [this website](https://bayareacircuits.com/) and received a week after ordering. The following picture shows the first version of the board ordered.
+
+![](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/board%20rev1.jpg).
  
 The first step of the building part has been to get rid of the USB/ethernet ports of the Pi. In addition, the header of the Pi has been inverted so that the Pi can be mounted on top of the PC104 board. We get the following result:
 
@@ -82,9 +94,16 @@ The different parts ordered are then soldered on the PC104 and the Raspberry Pi 
 
 Note that the RF splitter has been removed from an older KickSat board and used on the new board.
 
+Most of the techniques used for soldering surface components are described in [this video](https://www.youtube.com/watch?v=3NN7UGWYmBY).
+
 ![](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/20190315_131603.jpg)
 
 While soldering, regular testing is made on the different connections to make sure there are no shorts and that every pin is connected as it should, based on the eagle CAD. The USB socket is tested by powering the Pi and connecting a mouse on the connector.
+
+
+# Software
+
+As mentioned above, the SDR will send the data to the single computer which processes the data on-board, before sending the information to the motherboard and then to the ground, using regular antennas. The role of the software side is to take as an input the radio signals from the Tags that are collected by the SDR and 'extract' the position of these Tags (as well as other potential data coming from sensors on the Tag). We have been focusing on reading the doppler shift of a Tag using GNUradio.
 
 
 
