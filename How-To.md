@@ -1,4 +1,6 @@
-This page describes the process of the fabrication of the Payload (both Hardware and Sofwtare parts).
+This page describes the building process of the Payload subsystem of PandaSat
+
+![](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/pandasatlogo.jpg)
 
 # Components Description and Selection 
 
