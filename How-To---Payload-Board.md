@@ -107,6 +107,30 @@ While soldering, regular testing is made on the different connections to make su
 
 As mentioned above, the SDR will send the data to the single computer which processes the data on-board, before sending the information to the motherboard and then to the ground, using regular antennas. The role of the software side is to take as an input the radio signals from the Tags that are collected by the SDR and 'extract' the position of these Tags (as well as other potential data coming from sensors on the Tag). We have been focusing on reading the doppler shift of a Tag using GNUradio.
 
+The GNU folder in the repository contain various grc (GNUradio companion) files that are used for transmitting, receiving, and recording radio signals. Notably, several files are in the final phase of testing.
+* doppler_trans
+  * This file reads in a binary file and transmits it on an SDR.
+* record_and_track
+  * This file records the peak frequency received by an SDR. 
+  * The final flight software for PandaSat will be similar to this.
+* recording_doppler
+  * This file reads in a binary file to test accurate binary files for spoofing.
+
+A note about the GRC files: It is important to know the correct sampling frequencies. The SDRs use a much larger sample frequency than some of the other codes. The spoof files are written at 40 kHz while the SDRs operate in the 8 MHz range. The files can be sampled up to this frequency for spoofing and sampled down to this frequency for a smaller FFT range.
+
+The matlab files provided in this repo allow for creating a realistic doppler curve for position estimation testing. There are several included scripts that help with this:
+* DopplerSpoof.m
+  * This script output a binary file that contains a doppler shift that can be spoofed by GNUradio for testing. 
+  * Define orbital elements, a time vector (MJD), and the ground position of the tag.
+* SatellitePropagator.m
+  * This function uses mean motion to propagate a satellite's orbit
+  * This is used in the spoof code to provide the positioning of the satellite
+* RotationFcns
+  * This folder contains functions for building rotation matrices
+  * They are identical to matlab's rotx, roty, and rotz functions
+* SpaceMechFCNs
+  * This folder contains various functions for orbital mechanics
+  * These are used in the satellite propagation function
 
 
 
